@@ -1,0 +1,13 @@
+{
+	"name": "imba-spa",
+	"scripts": {
+		"dev": "imba serve index.html",
+		"build": "imba build index.html",
+		"start": "start dist/index.html"
+	},
+	"dependencies": {},
+	"devDependencies": {
+		"imba": "nightly",
+		"vite": "latest"
+	}
+}
